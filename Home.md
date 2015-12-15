@@ -2,18 +2,17 @@ Getting Started
 
 ## Reference Guide
 
-### Mithril methods
-* Events ($on,$trigger)
-* Routing ($api)
+### Monster-Mithril Core
+* Events ($on,$broadcast)
+* Routing (Api)
 * Controllers ($controller)
 * Models ($model)
 * Components ($comp)
 * Templates ($view)
 * Layouts ($layout)
-* Filters ($filter)
+* Filters ($filter,$f)
 * Popups ($popup)
 
-
-### Mithril Classes
+### Monster-Mithril Classes
 * List
 * Form
