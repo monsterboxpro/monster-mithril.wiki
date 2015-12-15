@@ -17,9 +17,9 @@ Name                       | eg.
 [Popups](Popups)           |`$popup`
 
 ### Monster-Mithril Classes
-Name                       |
----------------------------|-------------------
-* [List](List)             | Handles lists eg. indexes
-* [Show](Show)             | Handles show eg. indiviual members
-* [Form](Form)             | Handles popups
-* [Popup](Popup)           | Handles forms
+Name                     |
+-------------------------|-------------------
+[List](List)             | Handles lists eg. indexes
+[Show](Show)             | Handles show eg. indiviual members
+[Form](Form)             | Handles popups
+[Popup](Popup)           | Handles forms
