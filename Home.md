@@ -15,4 +15,6 @@ Getting Started
 
 ### Monster-Mithril Classes
 * List
+* Show
 * Form
+* Popup
