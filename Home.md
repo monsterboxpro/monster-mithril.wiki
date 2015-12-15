@@ -1,10 +1,19 @@
-$controller
-$view
-$comp
-$service
-$filter
+Getting Started
 
-List - Handles lists eg. indexes
-Show - Handles show eg. indiviual members
-Popup - Handles popups
-Form - Handles forms
+## Reference Guide
+
+### Mithril methods
+* Events ($on,$trigger)
+* Routing ($api)
+* Controllers ($controller)
+* Models ($model)
+* Components ($comp)
+* Templates ($view)
+* Layouts ($layout)
+* Filters ($filter)
+* Popups ($popup)
+
+
+### Mithril Classes
+* List
+* Form
