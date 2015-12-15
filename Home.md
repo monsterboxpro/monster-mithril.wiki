@@ -7,7 +7,7 @@ Getting Started
 Name                       | eg.
 ---------------------------|-------------------
 [Events](Events)           |`$on`  `$broadcast`
-[Routing](Routing)         |`*Api`
+[Routing](Routing)         |`Api`
 [Controllers](Controllers) |`$controller`
 [Models](Models)           |`$model`
 [Components](Components)   |`$comp`
