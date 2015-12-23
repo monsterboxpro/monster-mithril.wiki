@@ -59,6 +59,8 @@ $service 'Api', class extends ApiBase
         projects: 'get'
 ```
 
+You can set the method of the action to be `get', `put`, `post`, `patch`, `delete`
+
 will make the following chained methods:
 
 ```coffee
@@ -80,6 +82,8 @@ $service 'Api', class extends ApiBase
       member:
         group: 'get'
 ```
+
+You can set the method of the action to be `get', `put`, `post`, `patch`, `delete`
 
 will make the following chained methods:
 ```coffee
@@ -112,4 +116,24 @@ Api.users.group | `users/group`, `users/group#err`
 
 In the case of an error eg. 422, then an event will be fired with #err appended to its event name.
 
+### Arguments for Api Action
 
+#### Params for Index,Collection
+When you are calling an index or a collection action no arguments are required.
+`Api.<table>.<action>(data={}, success=nil, error=nil)`
+eg.
+
+```coffee
+Api.projects.index()
+Api.users.group()
+```
+#### Params for Show,Member
+When you are calling an show or a member action you need to pass in an id, an object with id or a monster-mithril model.
+`Api.<table>.<action>(model_id, data={}, success=nil, error=nil)`
+eg.
+
+```coffee
+Api.projects.index(@model)
+Api.users.group({id: 5})
+Api.tasks.index(2)
+```
