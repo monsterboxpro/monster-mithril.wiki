@@ -1,3 +1,14 @@
+In Mithril when you want something like a model you would have a json object with attributes with m.prop eg.
+
+```coffee
+moment = {
+  name: m.prop('')
+}
+```
+
+
+
+
 ### Defining a Model
 
 ```coffee
