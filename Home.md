@@ -10,7 +10,7 @@ Name                       | eg.
 [Routing](Routing)         |`Api`
 [Controllers](Controllers) |`$controller`
 [Models](Models)           |`$model`
-[Components](Components)   |`$comp`
+[Components](Components)   |`$component`, `$$`
 [Templates](Templates)     |`$view`
 [Layouts](Layouts)         |`$layout`
 [Filters](Filters)         |`$filter','$f`
