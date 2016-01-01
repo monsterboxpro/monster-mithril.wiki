@@ -38,6 +38,6 @@ reset all the columns values to default values set
 
 ```coffee
 model.reset({name: 'Andrew'})
-``
+```
 
 You can also pass a hash along to set the values.
