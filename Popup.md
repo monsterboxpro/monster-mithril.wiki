@@ -1,3 +1,11 @@
+## Define your model
+
+```coffee
+$model 'User',
+  columns:
+    name: ''
+```
+
 ### Defining a popup controller
 
 ```coffee
