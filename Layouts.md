@@ -38,3 +38,41 @@ $view 'users/form', class
   render:=>
     m '.fields', 'my fields'
 ```
+
+## Example of layouts/application.coffee 
+
+```coffee
+$view 'layouts/application', class
+  render:=>
+    m '.controller',
+      $$.header, @$.ctrl
+        m '.wrapper', @$.content
+        m '.push'
+      $$.footer()
+```
+
+## Example of layouts/popup.coffee
+
+```coffee
+$view 'layouts/popup', class
+  render:=>
+    return null unless @$.pop()
+    m ".popup_wrap.#{@$.popup_class}.pop",
+      m '.popup',
+        m '.popup_heading',
+          m '.popup_name', @$.title
+          m '.close',
+            m '.fa.fa-times', onclick: @$.cancel
+          m '.clear'
+        m '.popup_content',
+          if @$.opts.blank
+            @$.content
+          else
+            m 'form', {onsubmit: @$.submit},
+              @$.content
+              m '.submit',
+                m '.button.cancel',  onclick: @$.cancel, 'Cancel'
+                m "input[type='submit']", value: 'Submit'
+                m '.clear'
+              m '.clear'
+```
